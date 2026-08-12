@@ -1,7 +1,9 @@
 # 📖 Diário 
 
 Um diário digital desenvolvido com **React + Vite**, permitindo que o usuário registre e organize acontecimentos do seu dia a dia de forma simples e prática.
+
 ---
+
 ## 💡 Sobre o projeto
 
 O projeto consiste em uma aplicação de diário onde o usuário pode criar registros pessoais. Cada registro pode conter:
@@ -11,7 +13,9 @@ O projeto consiste em uma aplicação de diário onde o usuário pode criar regi
 * 📅 **Data** — data em que o registro foi criado.
 
 Os registros ficam organizados na aplicação, permitindo que o usuário acompanhe suas anotações e mantenha um histórico dos seus dias.
+
 ---
+
 ## 🚀 Tecnologias utilizadas
 
 * **React** — biblioteca utilizada para construir a interface e os componentes da aplicação.
@@ -19,7 +23,9 @@ Os registros ficam organizados na aplicação, permitindo que o usuário acompan
 * **JavaScript/TypeScript** — utilizados para desenvolver a lógica da aplicação.
 * **CSS** — utilizado para estilizar e organizar a interface.
 * **PWA (Progressive Web App)** — utilizado para transformar o site em uma aplicação que pode oferecer recursos semelhantes aos de um aplicativo instalado.
+
 ---
+
 ## 📱 PWA
 
 A aplicação utiliza o conceito de **PWA (Progressive Web App)**, que permite que um site tenha características de aplicativos tradicionais.
@@ -33,6 +39,7 @@ Com o PWA, o diário pode:
 * 🔄 Utilizar um **Service Worker** para gerenciar recursos armazenados em cache.
 
 Dessa forma, o projeto não funciona apenas como uma página web, mas também pode proporcionar uma experiência semelhante à de um aplicativo.
+
 ---
 
 ## ⚙️ Instalação
