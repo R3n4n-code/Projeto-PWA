@@ -1,0 +1,123 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+
+}
+
+body { 
+  font-family: cursive, Helvetica, sans-serif; 
+  background: #f4f6f8; 
+  color: #1f2937;
+}
+
+.App { 
+  width: 100%; 
+  max-width: 900px; 
+  min-height: 100vh; 
+  margin: 0 auto; 
+  padding: 50px 20px;
+  
+  
+}
+h1 { 
+  font-size: 30px; 
+  font-weight: bold; 
+  color: #111827; 
+  margin-bottom: 20px;
+  text-align: center;
+}
+.form {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  max-width: 20rem;
+  height: 23rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  gap: 10px;
+  margin: 0 auto 40px;
+}
+.form label { 
+  margin-top: 10px; 
+  font-size: 15px; 
+  font-weight: 600; 
+  color: #374151; 
+  
+}
+
+.form input { 
+  width: 95%; 
+  padding: 10px; 
+  border: 2px solid #d1d5db; 
+  border-radius: 6px; 
+  font-size: 14px; 
+  transition: 0.3s;
+}
+
+.form input:focus { 
+  border-color: #6366f1; 
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15); 
+}
+
+.form button { 
+  margin-top: 20px; 
+  padding: 13px; 
+  border: none; 
+  border-radius: 8px; 
+  background: #6366f1; 
+  color: #ffffff; 
+  font-size: 16px; 
+  font-weight: bold; 
+  cursor: pointer; 
+  transition: 0.2s; 
+} 
+.form button:hover { 
+  background: #4f46e5; 
+  transform: translateY(-2px); 
+}
+
+.diario { margin-bottom: 20px; 
+  padding: 25px; 
+  background: #ffffff; 
+  border-radius: 14px; 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07); 
+  transition: 0.2s; 
+} 
+
+.diario:hover { 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+} 
+
+.diario h2 { 
+  margin-bottom: 15px; 
+  color: #6366f1; 
+} 
+
+.diario p { 
+  margin-bottom: 8px; 
+  line-height: 1.5; 
+} 
+  
+.deletar { 
+    margin-top: 15px;
+    padding: 9px 15px; 
+    border: none; 
+    border-radius: 7px; 
+    background: #ef4444; 
+    color: white; 
+    font-weight: bold; 
+    cursor: pointer; transition: 0.2s; 
+  } 
+  
+  .deletar:hover { 
+    background: #dc2626; 
+  } 
+  
+  @media (max-width: 600px) { 
+    .App { padding: 30px 15px; } 
+    .form { padding: 20px; } 
+    .diario { padding: 20px; } 
+  }
